@@ -14,7 +14,7 @@ Scholar of language and related technologies, with a specific interest in NLP an
     - Linguistic data collection and processing
     - Documentation and coordination of data collection
 
-- **NLP Intern at Vicomtech** *(2026 - Present)*
+- **NLP Intern at Vicomtech** *(2026)*
     - Data-to-Text generation tasks
     - Data pre- and postprocessing  
     - Evaluation script development (including LLM-as-judge approaches)
