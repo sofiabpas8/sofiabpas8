@@ -2,12 +2,17 @@
 
 **Linguist · Philologist · NLP Specialist**
 
-Currently pursuing a Master's degree in Language Analysis and Processing at the University of the Basque Country (UPV/EHU).  
+Currently working at Euskorpora on language resources for Basque, while pursuing a Master's degree in Language Analysis and Processing at the University of the Basque Country (UPV/EHU). 
 Scholar of language and related technologies, with a specific interest in NLP and computational approaches to language.
 
 ---
 
 ### Experience in Computational Linguistics
+
+- **Junior AI Expert at Euskorpora** *(2026 - Present)*
+    - Design and preparation of Basque language corpora
+    - Linguistic data collection and processing
+    - Documentation and coordination of data collection
 
 - **NLP Intern at Vicomtech** *(2026 - Present)*
     - Data-to-Text generation tasks
